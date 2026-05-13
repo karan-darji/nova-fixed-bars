@@ -21,9 +21,11 @@ function calibrateWidths() {
     const sidebar = document.querySelector('.w-sidebar')
     const content = document.querySelector('#nova .content')
 
-    sidebar.style = 'height: 100%'
+    if (sidebar && content) {
+        sidebar.style = 'height: 100%'
 
-    content.style.marginLeft = sidebar.offsetWidth + 'px'
-    content.style.width = 'auto'
-    content.style.maxWidth = '100%'
+        content.style.marginLeft = sidebar.offsetWidth + 'px'
+        content.style.width = 'auto'
+        content.style.maxWidth = '100%'
+    }
 }
