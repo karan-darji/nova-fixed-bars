@@ -11,12 +11,13 @@ window.addEventListener('resize', function() {
 })
 
 function calibrateWidths() {
-    document
-        .querySelector('meta[name=viewport]')
-        .setAttribute(
+    let viewport = document.querySelector('meta[name=viewport]');
+    if (viewport) {
+        viewport.setAttribute(
             'content',
             'width=device-width, height=device-height, initial-scale=1.0, minimum-scale=1.0'
-        )
+        );
+    }
 
     const sidebar = document.querySelector('.w-sidebar')
     const content = document.querySelector('#nova .content')

@@ -25,9 +25,12 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         }
     }
-    new PerfectScrollbar(document.querySelector('.w-sidebar:first-of-type'), {
-        swipeEasing: false,
-        wheelPropagation: false,
-        suppressScrollX: true,
-    });
+    let sidebarEl = document.querySelector('.w-sidebar:first-of-type');
+    if (sidebarEl) {
+        new PerfectScrollbar(sidebarEl, {
+            swipeEasing: false,
+            wheelPropagation: false,
+            suppressScrollX: true,
+        });
+    }
 }, false);
